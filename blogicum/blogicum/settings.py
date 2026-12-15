@@ -97,6 +97,7 @@ STATICFILES_DIRS = [os.path.join(BASE_DIR, 'static')]
 MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
 
+LOGIN_URL = 'login'
 LOGIN_REDIRECT_URL = 'blog:index'
 CSRF_FAILURE_VIEW = 'pages.views.csrf_failure'
 
